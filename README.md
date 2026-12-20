@@ -121,6 +121,10 @@ A data analytics platform that processes podcast transcripts and extracts meanin
 
 ### 3. DeepScholar Indexer
 
+<p align="center">
+  <img src="assets/project-deepscholar.svg" alt="DeepScholar Indexer" width="85%" />
+</p>
+
 An academic research discovery platform that collects, organizes, and analyzes research publications from multiple academic sources.
 
 **Tech Stack:** Python, FastAPI, Streamlit, Firebase, NLP.
