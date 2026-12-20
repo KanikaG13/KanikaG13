@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="assets/hero-banner.svg" alt="Kanika G · Data Engineer" width="100%"/>
 
@@ -15,81 +15,98 @@
 
 ## 👩‍💻 About Me
 
-- 🎯 Data Engineering enthusiast moving from Full Stack Development, **open to internships and placements**
-- 🏗️ I build ETL pipelines, **medallion-architecture** data platforms and analytics dashboards
-- 📈 Ingested **100K+ records** across pipelines using Python, PySpark, FastAPI, Power BI and Docker
-- 🕸️ Hands-on with scraping, crawling, indexing, transformation, data unification and visualization
-- 🎓 MSc Software Systems student · CGPA **8.6 / 10**
-- 💬 Ask me about **PySpark, Airflow, BigQuery, dbt and medallion architecture**
+- 🎯 Data Engineering enthusiast moving from Full Stack Development, **open to internships and placements**.
+- 🏗️ I build ETL pipelines, **medallion-architecture** data platforms and analytics dashboards.
+- 📈 Ingested **100K+ records** across pipelines using Python, PySpark, FastAPI, Power BI and Docker.
+- 🕸️ Hands-on with scraping, crawling, indexing, transformation, data unification and visualization.
+- 🎓 MSc Software Systems student · CGPA **8.6 / 10**.
+- 💬 Ask me about **PySpark, Airflow, BigQuery, dbt and medallion architecture**.
 
-<br/>
+---
 
 ## 🚀 Featured Projects
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/KanikaG13/llm-observability-tracker"><img src="assets/project-llm.svg" alt="LLM Observability and Token Economy Tracker"/></a>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/KanikaG13/llm-observability-tracker">
+<img src="assets/project-llm.svg" alt="LLM Observability and Token Economy Tracker" width="100%"/>
+</a>
 </td>
-<td width="50%" valign="top">
-<a href="https://github.com/KanikaG13/podcast-intelligence"><img src="assets/project-podcast.svg" alt="Podcast Intelligence and Transcript Analytics Platform"/></a>
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/KanikaG13/podcast-intelligence">
+<img src="assets/project-podcast.svg" alt="Podcast Intelligence and Transcript Analytics Platform" width="100%"/>
+</a>
 </td>
 </tr>
 <tr>
 <td colspan="2" align="center">
-<a href="https://github.com/KanikaG13/REPLACE-WITH-DEEPSCHOLAR-REPO-NAME"><img src="assets/project-deepscholar.svg" alt="DeepScholar Indexer" width="50%"/></a>
+<img src="assets/project-deepscholar.svg" alt="DeepScholar Indexer" width="70%"/>
 </td>
 </tr>
 </table>
 
-<br/>
+---
 
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="assets/skills-bento.svg" alt="Technical skills" width="100%"/>
+### Programming Languages
 
-<br/><br/>
+<img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python JavaScript HTML CSS"/>
 
-<img src="https://skillicons.dev/icons?i=py,spark,airflow,docker,gcp,aws,kubernetes,mongodb,mysql,fastapi,pandas,powerbi,linux,git,js,html,css,laravel,bootstrap&perline=10" alt="Tech icons"/>
+### Data Engineering & Processing
+
+<img src="https://skillicons.dev/icons?i=spark,airflow,docker" alt="Spark Airflow Docker"/>
+
+<p>
+<img src="https://img.shields.io/badge/PySpark-EE4C2C?style=for-the-badge&logo=apachespark&logoColor=white"/>
+<img src="https://img.shields.io/badge/ETL%2FELT-2563EB?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Medallion_Architecture-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white"/>
+</p>
+
+### Databases & Cloud
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,gcp,aws,kubernetes" alt="MongoDB MySQL PostgreSQL GCP AWS Kubernetes"/>
+
+<p>
+<img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white"/>
+<img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black"/>
+</p>
+
+### Frameworks & Development Tools
+
+<img src="https://skillicons.dev/icons?i=fastapi,streamlit,react,nodejs,laravel,bootstrap,git,github,linux" alt="Development tools"/>
+
+### Business Intelligence
+
+<p>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white"/>
+<img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white"/>
+</p>
 
 </div>
 
-<br/>
+---
 
 ## 💼 Experience & Education
 
 <img src="assets/experience-timeline.svg" alt="Experience and education timeline" width="100%"/>
 
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=KanikaG13&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" alt="GitHub stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KanikaG13&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=KanikaG13&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak"/>
-
-</div>
-
-<br/>
+---
 
 ## 🏅 Certifications
 
-<div align="center">
+- Cloud Essentials — AWS
+- Cloud Application Development Foundation — Coursera
+- Developing Soft Skills & Personality — NPTEL
+- HDCA — CSC Computer Education
+- Full Stack Development — Adoro Institute of Multimedia
 
-![AWS](https://img.shields.io/badge/AWS-Cloud_Essentials-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Coursera](https://img.shields.io/badge/Coursera-Cloud_Application_Development_Foundation-0056D2?style=flat-square&logo=coursera&logoColor=white)
-![NPTEL](https://img.shields.io/badge/NPTEL-Developing_Soft_Skills_%26_Personality-E4572E?style=flat-square)
-![CSC](https://img.shields.io/badge/CSC-HDCA-2ea44f?style=flat-square)
-![Adoro](https://img.shields.io/badge/Adoro_Institute-Full_Stack_Development-8957e5?style=flat-square)
-
-</div>
-
-<br/>
+---
 
 ## 🐍 Contribution Snake
 
