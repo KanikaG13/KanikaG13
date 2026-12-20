@@ -1,160 +1,215 @@
-&#x20;\<div align="center">
+ 
+<p align="center">
+  <img src="assets/hero-banner.svg" alt="Kanika G - Data Engineering" width="100%" />
+</p>
 
-\<img src="assets/hero-banner.svg" alt="Kanika G · Data Engineer" width="100%"/>
+<h1 align="center">Hi there, I'm Kanika! 👋</h1>
 
-\<br/>
+<h3 align="center">Data Engineering Enthusiast | Full Stack Developer | MSc Software Systems Student</h3>
 
-
-
-\
-
-
-\</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/kanika-g-b35773285/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:gkanika12a@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/KanikaG13">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" alt="GitHub" />
+  </a>
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-- 🎯 Data Engineering enthusiast moving from Full Stack Development, **open to internships and placements**.
-- 🏗️ I build ETL pipelines, **medallion-architecture** data platforms and analytics dashboards.
-- 📈 Ingested **100K+ records** across pipelines using Python, PySpark, FastAPI, Power BI and Docker.
-- 🕸️ Hands-on with scraping, crawling, indexing, transformation, data unification and visualization.
-- 🎓 MSc Software Systems student · CGPA **8.6 / 10**.
-- 💬 Ask me about **PySpark, Airflow, BigQuery, dbt and medallion architecture**.
-
----
-
-## 🚀 Featured Projects
-
-\<div align="center">
-
-\<a href="[https://github.com/KanikaG13/llm-observability-tracker](https://github.com/KanikaG13/llm-observability-tracker)">
-&#x20; \<img src="assets/project-llm.svg" alt="LLM Observability and Token Economy Tracker" width="85%"/>
-\</a>
-
-\<br/>\<br/>
-
-\<a href="[https://github.com/KanikaG13/podcast-intelligence](https://github.com/KanikaG13/podcast-intelligence)">
-&#x20; \<img src="assets/project-podcast.svg" alt="Podcast Intelligence and Transcript Analytics Platform" width="85%"/>
-\</a>
-
-\</div>
+- 🎓 Pursuing **MSc Software Systems** at Sri Krishna Arts and Science College, Coimbatore.
+- 💡 Transitioning from Full Stack Development towards **Data Engineering**.
+- 🔍 Interested in building scalable ETL pipelines, data processing systems, and analytics platforms.
+- ⚙️ Experienced in web scraping, data cleaning, transformation, and dashboard development.
+- 📊 Exploring Big Data technologies, Medallion Architecture, and cloud-based data solutions.
+- 🚀 Continuously learning and building real-world projects.
 
 ---
 
 ## 🛠️ Tech Stack
 
-\<div align="center">
-
 ### Programming Languages
-
-\<img src="[https://skillicons.dev/icons?i=python,js,html,css&theme=dark](https://skillicons.dev/icons?i=python,js,html,css\&theme=dark)" alt="Python, JavaScript, HTML and CSS"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+</p>
 
 ### Data Engineering & Processing
+<p>
+  <img src="https://skillicons.dev/icons?i=apacheairflow,docker,mongodb,mysql,postgres" />
+  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/PySpark-Data%20Processing-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ETL%2FELT-Pipelines-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Medallion-Architecture-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DuckDB-Analytics-yellow?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BigQuery-Cloud%20Warehouse-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" />
+</p>
 
-\<img src="[https://skillicons.dev/icons?i=docker,git,github,linux&theme=dark](https://skillicons.dev/icons?i=docker,git,github,linux\&theme=dark)" alt="Docker, Git, GitHub and Linux"/>
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/PySpark-EE4C2C?style=for-the-badge&logo=apachespark&logoColor=white](https://img.shields.io/badge/PySpark-EE4C2C?style=for-the-badge\&logo=apachespark\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge\&logo=apachespark\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge\&logo=apacheairflow\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge\&logo=dbt\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/ETL%2FELT-2563EB?style=for-the-badge](https://img.shields.io/badge/ETL%2FELT-2563EB?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Medallion_Architecture-7C3AED?style=for-the-badge](https://img.shields.io/badge/Medallion_Architecture-7C3AED?style=for-the-badge)"/>
-\</p>
+### Backend & Frameworks
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,laravel,bootstrap" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+</p>
 
 ### Databases & Cloud
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,gcp" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+</p>
 
-\<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,gcp&theme=dark](https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,gcp\&theme=dark)" alt="MongoDB, MySQL, PostgreSQL, AWS and Google Cloud"/>
+### Data Analytics & Visualization
+<p>
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" />
+</p>
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white](https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge\&logo=googlebigquery\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge\&logo=duckdb\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Data_Warehousing-334155?style=for-the-badge](https://img.shields.io/badge/Data_Warehousing-334155?style=for-the-badge)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes\&logoColor=white)"/>
-\</p>
-
-### Frameworks & Development
-
-\<img src="[https://skillicons.dev/icons?i=fastapi,react,nodejs,laravel,bootstrap&theme=dark](https://skillicons.dev/icons?i=fastapi,react,nodejs,laravel,bootstrap\&theme=dark)" alt="FastAPI, React, Node.js, Laravel and Bootstrap"/>
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge\&logo=chartdotjs\&logoColor=white)"/>
-\</p>
-
-### Business Intelligence
-
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=tableau\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white](https://img.shields.io/badge/Looker-4285F4?style=for-the-badge\&logo=looker\&logoColor=white)"/>
-\</p>
-
-\</div>
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
+</p>
 
 ---
 
-## 💼 Experience & Education
+## 🚀 Featured Projects
 
-\<img src="assets/experience-timeline.svg" alt="Experience and education timeline" width="100%"/>
+### 1. LLM Observability & Token Economy Tracker
+
+<p align="center">
+  <img src="assets/project-llm.svg" alt="LLM Observability and Token Economy Tracker" width="85%" />
+</p>
+
+A data engineering and analytics platform designed to monitor LLM usage, token consumption, latency, costs, and operational alerts.
+
+**Tech Stack:** PySpark, Medallion Architecture, DuckDB, Parquet, FastAPI, Chart.js, Power BI, Docker.
+
+**Highlights:**
+- Built a Bronze, Silver, and Gold data processing pipeline.
+- Processed 10K synthetic LLM telemetry records.
+- Designed a star-schema analytical warehouse using DuckDB and Parquet.
+- Developed monitoring modules and an alert engine.
+- Created interactive Power BI dashboards.
+
+### 2. Podcast Intelligence & Transcript Analytics Platform
+
+<p align="center">
+  <a href="https://github.com/KanikaG13/podcast-intelligence">
+    <img src="assets/project-podcast.svg" alt="Podcast Intelligence and Transcript Analytics Platform" width="85%" />
+  </a>
+</p>
+
+A data analytics platform that processes podcast transcripts and extracts meaningful insights through NLP and semantic search.
+
+**Tech Stack:** Python, BigQuery, NLP, Data Processing, Semantic Search.
+
+**Highlights:**
+- Built transcript ingestion and processing workflows.
+- Implemented text chunking and normalization.
+- Extracted entities and meaningful information using NLP.
+- Developed semantic search capabilities.
+- Organized transcript data for analytical exploration.
+
+**Repository:** [Podcast Intelligence](https://github.com/KanikaG13/podcast-intelligence)
+
+### 3. DeepScholar Indexer
+
+An academic research discovery platform that collects, organizes, and analyzes research publications from multiple academic sources.
+
+**Tech Stack:** Python, FastAPI, Streamlit, Firebase, NLP.
+
+**Highlights:**
+- Integrated research metadata from Google Scholar, arXiv, and CrossRef.
+- Implemented DOI and abstract-based paper discovery.
+- Built role-based access with Student, Faculty, and Admin dashboards.
+- Developed co-author network analysis.
+- Added AI-powered recommendations and an NLP chatbot.
 
 ---
 
-## 🏅 Certifications & Learning
+## 💼 Experience
 
-\<div align="center">
+<p align="center">
+  <img src="assets/experience-timeline.svg" alt="Professional Experience Timeline" width="90%" />
+</p>
 
-\<table>
-\<tr>
-\<td align="center" width="50%">
+**Developer Intern — HAN Digital Solution (P) Ltd.**
 
-☁️ **CLOUD & TECHNOLOGY**
+*May 2025 – October 2025 | Coimbatore*
 
-\<br/>\<br/>
-
-\<img src="[https://img.shields.io/badge/AWS-Cloud_Essentials-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-Cloud_Essentials-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)"/>
-
-\<br/>\<br/>
-
-\<img src="[https://img.shields.io/badge/Cloud_Application_Development_Foundation-Coursera-0056D2?style=for-the-badge&logo=coursera&logoColor=white](https://img.shields.io/badge/Cloud_Application_Development_Foundation-Coursera-0056D2?style=for-the-badge\&logo=coursera\&logoColor=white)"/>
-
-\</td>
-\<td align="center" width="50%">
-
-📚 **PROFESSIONAL DEVELOPMENT**
-
-\<br/>\<br/>
-
-\<img src="[https://img.shields.io/badge/Developing_Soft_Skills\_%26_Personality-NPTEL-E4572E?style=for-the-badge](https://img.shields.io/badge/Developing_Soft_Skills_%26_Personality-NPTEL-E4572E?style=for-the-badge)"/>
-
-\<br/>\<br/>
-
-\<img src="[https://img.shields.io/badge/HDCA-CSC_Computer_Education-2ea44f?style=for-the-badge](https://img.shields.io/badge/HDCA-CSC_Computer_Education-2ea44f?style=for-the-badge)"/>
-
-\<br/>\<br/>
-
-\<img src="[https://img.shields.io/badge/Full_Stack_Development-Adoro_Institute-8957e5?style=for-the-badge](https://img.shields.io/badge/Full_Stack_Development-Adoro_Institute-8957e5?style=for-the-badge)"/>
-
-\</td>
-\</tr>
-\</table>
-
-\</div>
+- Worked on web scraping, crawling, indexing, and data transformation.
+- Developed data cleaning and normalization workflows across multiple sources.
+- Reduced manual data preparation effort by approximately 40%.
+- Worked with Laravel and Streamlit for application development.
+- Created Python-based charts, trend reports, and dashboards.
 
 ---
 
-## 🐍 Contribution Activity
+## 🏅 Certifications
 
-\<div align="center">
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      ☁️ <br />
+      <b>Cloud Essentials</b><br />
+      AWS
+    </td>
+    <td align="center" width="50%">
+      🌐 <br />
+      <b>Cloud Application Development Foundation</b><br />
+      Coursera
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      🧠 <br />
+      <b>Developing Soft Skills & Personality</b><br />
+      NPTEL
+    </td>
+    <td align="center">
+      💻 <br />
+      <b>HDCA</b><br />
+      CSC Computer Education
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      🚀 <br />
+      <b>Full Stack Development</b><br />
+      Adoro Institute of Multimedia
+    </td>
+  </tr>
+</table>
 
-\<picture>   \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/KanikaG13/KanikaG13/output/github-snake-dark.svg](https://raw.githubusercontent.com/KanikaG13/KanikaG13/output/github-snake-dark.svg)"/>   \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/KanikaG13/KanikaG13/output/github-snake.svg](https://raw.githubusercontent.com/KanikaG13/KanikaG13/output/github-snake.svg)"/>   \<img alt="GitHub contribution snake animation" src="[https://raw.githubusercontent.com/KanikaG13/KanikaG13/output/github-snake.svg](https://raw.githubusercontent.com/KanikaG13/KanikaG13/output/github-snake.svg)" width="100%"/> \</picture>
+---
 
-\<br/>\<br/>
+## 🐍 GitHub Contribution Snake
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=12,20,24\&height=110\&section=footer)" width="100%" alt=""/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KanikaG13/KanikaG13/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KanikaG13/KanikaG13/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/KanikaG13/KanikaG13/output/github-snake.svg" />
+  </picture>
+</p>
 
-*Let's build something data-driven together. 🚀*
+---
 
-\</div>
+## 📫 Let's Connect
+
+<p align="center">
+  <a href="https://github.com/KanikaG13">GitHub</a> •
+  <a href="https://www.linkedin.com/in/kanika-g-b35773285/">LinkedIn</a> •
+  <a href="mailto:gkanika12a@gmail.com">Email</a>
+</p>
+
+<p align="center">
+  <i>Building, learning, and transforming data into meaningful insights. 🚀</i>
+</p>
