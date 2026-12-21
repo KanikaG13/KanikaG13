@@ -33,56 +33,63 @@
 ---
 
 
+
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img
-    src="assets/skills-bento.svg"
-    alt="Animated Technology Stack - Programming, Data Engineering, Cloud, Databases and Analytics"
-    width="100%"
-  />
+  <img src="assets/skills-bento.svg" alt="Animated Data Engineering Skills" width="100%" />
 </p>
 
+### 💻 Programming Languages
 
-### Data Engineering & Processing
-<p>
-  <img src="https://skillicons.dev/icons?i=apacheairflow,docker,mongodb,mysql,postgres" />
-  <img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+</p>
+
+### ⚙️ Data Engineering & Processing
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=apachespark,airflow,docker" />
   <img src="https://img.shields.io/badge/PySpark-Data%20Processing-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/ETL%2FELT-Pipelines-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Medallion-Architecture-8A2BE2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DuckDB-Analytics-yellow?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/BigQuery-Cloud%20Warehouse-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
 </p>
 
-### Backend & Frameworks
-<p>
+### 🧩 Backend & Frameworks
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=fastapi,laravel,bootstrap" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
-### Databases & Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,gcp" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+### 🗄️ Databases & Cloud
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,gcp,firebase" />
+  <img src="https://img.shields.io/badge/BigQuery-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white" />
+  <img src="https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black" />
 </p>
 
-### Data Analytics & Visualization
-<p>
+### 📊 Data Analytics & Visualization
+
+<p align="center">
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
   <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
   <img src="https://img.shields.io/badge/Looker-4285F4?style=for-the-badge&logo=looker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=pandas" />
   <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" />
 </p>
 
-### Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" />
+### 🛠️ Tools & Platforms
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,powershell" />
+  <img src="https://skillicons.dev/icons?i=kubernetes" />
 </p>
 
 ---
+
 
 ## 🚀 Featured Projects
 
