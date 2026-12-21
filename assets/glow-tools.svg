@@ -25,7 +25,7 @@
   <g transform="translate(0,0)">
 
     <!-- Tools Icon -->
-    <g transform="translate(105,0)"
+    <g transform="translate(95,0)"
        fill="none"
        stroke="url(#silverGradient)"
        stroke-width="2.5"
@@ -50,7 +50,7 @@
     </g>
 
     <!-- Heading -->
-    <text x="300" y="38"
+    <text x="290" y="38"
           text-anchor="middle"
           font-family="Arial, sans-serif"
           font-size="25"
