@@ -37,10 +37,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=My+Technology+Stack;Data+Engineering+%7C+Analytics;Building+Data-Driven+Solutions" />
 </p>
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:6366F1,100:00D9FF&height=3&section=header" width="80%" />
+  <img src="assets/animated-divider.svg" width="80%" alt="Animated gradient divider"/>
 </p>
 
-### 💻 Programming Languages
+<p align="center">
+  <img src="assets/glow-heading.svg" alt="Programming Languages"/>
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
