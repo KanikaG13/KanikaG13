@@ -1,7 +1,7 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="600" height="55"
-     viewBox="0 0 600 55">
+     width="600" height="60"
+     viewBox="0 0 600 60">
 
   <defs>
     <linearGradient id="silverGradient"
@@ -13,10 +13,9 @@
     </linearGradient>
 
     <filter id="silverGlow"
-            x="-30%" y="-50%"
-            width="160%" height="200%">
-      <feGaussianBlur stdDeviation="2.5"
-                      result="blur"/>
+            x="-20%" y="-50%"
+            width="140%" height="200%">
+      <feGaussianBlur stdDeviation="1.8" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -24,18 +23,17 @@
     </filter>
   </defs>
 
-  <text x="300" y="36"
+  <text x="300" y="38"
         text-anchor="middle"
         font-family="Arial, sans-serif"
         font-size="25"
         font-weight="bold"
         fill="url(#silverGradient)"
         filter="url(#silverGlow)">
-
-    💻 Programming Languages
+    Programming Languages
 
     <animate attributeName="opacity"
-             values="0.8;1;0.8"
+             values="0.85;1;0.85"
              dur="4s"
              repeatCount="indefinite"/>
   </text>
