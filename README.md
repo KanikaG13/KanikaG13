@@ -41,7 +41,9 @@
 </p>
 
 <p align="center">
-  <img src="./assets/glow-heading.svg" alt="Programming Languages" />
+  <img src="https://raw.githubusercontent.com/KanikaG13/KanikaG13/main/assets/glow-heading.svg?v=2"
+       alt="Programming Languages"
+       width="600" />
 </p>
 
 <p align="center">
