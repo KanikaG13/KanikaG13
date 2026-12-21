@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/glow-heading.svg" alt="Programming Languages"/>
+  <img src="./assets/glow-heading.svg" alt="Programming Languages" />
 </p>
 
 <p align="center">
