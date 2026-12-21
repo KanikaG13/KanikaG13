@@ -50,7 +50,9 @@
   <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
 </p>
 
-### ⚙️ Data Engineering & Processing
+<p align="center">
+  <img src="./assets/glow-data-engineering.svg" alt="Data Engineering & Processing"/>
+</p>
 
 <p align="center">
   <!-- PySpark -->
@@ -72,14 +74,20 @@
   <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" height="40" alt="dbt"/>
 </p>
 
-### 🧩 Backend & Frameworks
+<p align="center">
+  <img src="./assets/glow-backend.svg" alt="Backend & Frameworks"/>
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=fastapi,laravel,bootstrap" />
   <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="40" height="40" alt="Streamlit" />
 </p>
 
-### 🗄️ Databases & Cloud
+<p align="center">
+  <img src="./assets/glow-databases.svg"
+       alt="Databases & Cloud"
+       width="600"/>
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,gcp,firebase" />
@@ -87,7 +95,9 @@
   <img src="https://cdn.simpleicons.org/duckdb/FFF000" width="40" height="40" alt="DuckDB" />
 </p>
 
-### 📊 Data Analytics & Visualization
+<p align="center">
+  <img src="./assets/glow-analytics.svg" alt="Data Analytics & Visualization"/>
+</p>
 
 <p align="center">
   <!-- Power BI -->
@@ -106,7 +116,9 @@
   <img src="https://cdn.simpleicons.org/pandas/150458" width="40" height="40" alt="Pandas" />
 </p>
 
-### 🛠️ Tools & Platforms
+<p align="center">
+  <img src="./assets/glow-tools.svg" alt="Tools & Platforms"/>
+</p>
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker,powershell,kubernetes" />
