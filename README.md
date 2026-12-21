@@ -32,15 +32,10 @@
 
 ---
 
-
-
-
 ## 🛠️ Tech Stack
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=My+Technology+Stack;Data+Engineering+%7C+Analytics;Building+Data-Driven+Solutions" />
 </p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:6366F1,100:00D9FF&height=3&section=header" width="80%" />
 </p>
@@ -48,19 +43,29 @@
 ### 💻 Programming Languages
 
 <p align="center">
-  <img src="assets/animated/python.gif" width="40" height="40" alt="Python" />
-  <img src="https://skillicons.dev/icons?i=java,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
 </p>
 
 ### ⚙️ Data Engineering & Processing
 
 <p align="center">
-  <img src="assets/animated/spark.gif" width="40" height="40" alt="Apache Spark" />
-  <img src="assets/animated/databricks.gif" width="40" height="40" alt="Databricks" />
-  <img src="assets/animated/airflow.gif" width="40" height="40" alt="Apache Airflow" />
-  <img src="assets/animated/kafka.gif" width="40" height="40" alt="Apache Kafka" />
-  <img src="assets/animated/delta.gif" width="40" height="40" alt="Delta Lake" />
-  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" height="40" alt="dbt" />
+  <!-- PySpark -->
+  <img src="https://cdn.simpleicons.org/apachespark/E25A1C" width="40" height="40" alt="PySpark" />
+
+  <!-- Data Processing -->
+  <img src="https://cdn.simpleicons.org/databricks/FF3621" width="40" height="40" alt="Databricks" />
+
+  <!-- ETL / ELT -->
+  <img src="https://cdn.simpleicons.org/apacheairflow/017CEE" width="40" height="40" alt="Apache Airflow" />
+
+  <!-- Data Pipelines -->
+  <img src="https://cdn.simpleicons.org/apachekafka/231F20" width="40" height="40" alt="Apache Kafka" />
+
+  <!-- Medallion Architecture -->
+  <img src="https://cdn.simpleicons.org/delta/00ADD8" width="40" height="40" alt="Delta Lake" />
+
+  <!-- dbt -->
+  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" height="40" alt="dbt"/>
 </p>
 
 ### 🧩 Backend & Frameworks
@@ -73,21 +78,27 @@
 ### 🗄️ Databases & Cloud
 
 <p align="center">
-  <img src="assets/animated/mongodb.gif" width="40" height="40" alt="MongoDB" />
-  <img src="assets/animated/mysql.gif" width="40" height="40" alt="MySQL" />
-  <img src="assets/animated/postgresql.gif" width="40" height="40" alt="PostgreSQL" />
-  <img src="https://skillicons.dev/icons?i=aws,gcp,firebase" />
-  <img src="assets/animated/bigquery.gif" width="40" height="40" alt="BigQuery" />
-  <img src="assets/animated/duckdb.gif" width="40" height="40" alt="DuckDB" />
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,aws,gcp,firebase" />
+  <img src="https://cdn.simpleicons.org/googlebigquery/669DF6" width="40" height="40" alt="BigQuery" />
+  <img src="https://cdn.simpleicons.org/duckdb/FFF000" width="40" height="40" alt="DuckDB" />
 </p>
 
 ### 📊 Data Analytics & Visualization
 
 <p align="center">
+  <!-- Power BI -->
   <img src="assets/powerbi.svg" width="40" height="40" alt="Power BI" />
+
+  <!-- Tableau -->
   <img src="assets/tableau.svg" width="40" height="40" alt="Tableau" />
-  <img src="assets/animated/looker.gif" width="40" height="40" alt="Looker" />
+
+  <!-- Looker -->
+  <img src="https://cdn.simpleicons.org/looker/4285F4" width="40" height="40" alt="Looker" />
+
+  <!-- Chart.js -->
   <img src="https://cdn.simpleicons.org/chartdotjs/FF6384" width="40" height="40" alt="Chart.js" />
+
+  <!-- Pandas -->
   <img src="https://cdn.simpleicons.org/pandas/150458" width="40" height="40" alt="Pandas" />
 </p>
 
