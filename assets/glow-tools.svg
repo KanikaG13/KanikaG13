@@ -21,49 +21,46 @@
     </filter>
   </defs>
 
-  <!-- Centered Complete Content -->
-  <g transform="translate(0,0)">
+  <!-- Tools Icon -->
+  <g transform="translate(105,0)"
+     fill="none"
+     stroke="url(#silverGradient)"
+     stroke-width="2.5"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     filter="url(#silverGlow)">
 
-    <!-- Tools Icon -->
-    <g transform="translate(95,0)"
-       fill="none"
-       stroke="url(#silverGradient)"
-       stroke-width="2.5"
-       stroke-linecap="round"
-       stroke-linejoin="round"
-       filter="url(#silverGlow)">
+    <circle cx="0" cy="29" r="9"/>
+    <circle cx="0" cy="29" r="3"/>
 
-      <circle cx="0" cy="29" r="9"/>
-      <circle cx="0" cy="29" r="3"/>
-      <path d="M0 13 V17 M0 41 V45
-               M-16 29 H-12 M12 29 H16
-               M-11 18 L-8 21 M8 37 L11 40
-               M11 18 L8 21 M-8 37 L-11 40"/>
+    <path d="M0 13 V17 M0 41 V45
+             M-16 29 H-12 M12 29 H16
+             M-11 18 L-8 21 M8 37 L11 40
+             M11 18 L8 21 M-8 37 L-11 40"/>
 
-      <path d="M14 12
-               A9 9 0 0 0 4 23
-               L-11 38
-               A4 4 0 0 0 -5 44
-               L10 29
-               A9 9 0 0 0 21 19
-               L15 23 L10 18 Z"/>
-    </g>
-
-    <!-- Heading -->
-    <text x="290" y="38"
-          text-anchor="middle"
-          font-family="Arial, sans-serif"
-          font-size="25"
-          font-weight="bold"
-          fill="url(#silverGradient)"
-          filter="url(#silverGlow)">
-      Tools &amp; Platforms
-
-      <animate attributeName="opacity"
-               values="0.85;1;0.85"
-               dur="4s"
-               repeatCount="indefinite"/>
-    </text>
-
+    <path d="M14 12
+             A9 9 0 0 0 4 23
+             L-11 38
+             A4 4 0 0 0 -5 44
+             L10 29
+             A9 9 0 0 0 21 19
+             L15 23 L10 18 Z"/>
   </g>
+
+  <!-- Centered Heading -->
+  <text x="310" y="38"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="25"
+        font-weight="bold"
+        fill="url(#silverGradient)"
+        filter="url(#silverGlow)">
+    Tools &amp; Platforms
+
+    <animate attributeName="opacity"
+             values="0.85;1;0.85"
+             dur="4s"
+             repeatCount="indefinite"/>
+  </text>
+
 </svg>
