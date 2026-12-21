@@ -1,272 +1,227 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     viewBox="0 0 1000 300"
-     width="100%"
+     viewBox="0 0 1200 320"
+     width="1200"
+     height="320"
      role="img"
-     aria-label="Kanika G — Data Engineering Enthusiast">
+     aria-labelledby="title desc">
+
+  <title id="title">Kanika G — Data Engineering Enthusiast</title>
+  <desc id="desc">Animated neon data engineering banner with flowing data streams, pipeline nodes and a glowing database.</desc>
 
   <defs>
-    <linearGradient id="gradient" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#58a6ff"/>
-      <stop offset=".5" stop-color="#bc8cff"/>
-      <stop offset="1" stop-color="#f778ba"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07111f"/>
+      <stop offset="55%" stop-color="#101b35"/>
+      <stop offset="100%" stop-color="#081827"/>
     </linearGradient>
 
-    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#161b22"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
     </linearGradient>
 
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#21262d" stroke-width="1"/>
+    <linearGradient id="pipe" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity=".15"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity=".15"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity=".25"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid" width="36" height="36"
+             patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36"
+            fill="none" stroke="#8ba3c7"
+            stroke-opacity=".09" stroke-width="1"/>
     </pattern>
 
-    <radialGradient id="blueGlow">
-      <stop offset="0" stop-color="#58a6ff" stop-opacity=".30"/>
-      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
-    </radialGradient>
-
-    <radialGradient id="purpleGlow">
-      <stop offset="0" stop-color="#bc8cff" stop-opacity=".28"/>
-      <stop offset="1" stop-color="#bc8cff" stop-opacity="0"/>
-    </radialGradient>
+    <filter id="softGlow" x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
   <!-- Background -->
-  <rect width="1000" height="300" rx="18" fill="url(#background)"/>
-  <rect width="1000" height="300" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
+  <circle cx="930" cy="155" r="210" fill="url(#glow)"/>
 
-  <rect x=".5" y=".5" width="999" height="299" rx="18"
-        fill="none" stroke="#30363d"/>
+  <!-- Data streams -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M610 72 C730 72 730 112 820 112 S930 72 1100 72"
+          stroke="url(#pipe)" stroke-width="2"/>
 
-  <!-- Animated background glow -->
-  <circle cx="200" cy="80" r="170" fill="url(#blueGlow)">
-    <animate attributeName="cx" values="200;330;200"
-             dur="9s" repeatCount="indefinite"/>
-    <animate attributeName="cy" values="80;130;80"
-             dur="9s" repeatCount="indefinite"/>
+    <path d="M590 248 C720 248 740 210 830 210 S950 250 1120 250"
+          stroke="url(#pipe)" stroke-width="2"/>
+
+    <path d="M690 160 H1115"
+          stroke="#64748b" stroke-opacity=".22"
+          stroke-dasharray="4 10"/>
+
+    <path d="M760 42 V278 M870 42 V278 M980 42 V278 M1090 42 V278"
+          stroke="#64748b" stroke-opacity=".12"
+          stroke-dasharray="3 9"/>
+  </g>
+
+  <!-- Moving data packets -->
+  <g fill="#67e8f9" filter="url(#softGlow)">
+    <circle r="4">
+      <animateMotion dur="5s" repeatCount="indefinite"
+        path="M610 72 C730 72 730 112 820 112 S930 72 1100 72"/>
+    </circle>
+
+    <circle r="3">
+      <animateMotion dur="6.5s" begin="-2s"
+        repeatCount="indefinite"
+        path="M590 248 C720 248 740 210 830 210 S950 250 1120 250"/>
+    </circle>
+
+    <circle r="3">
+      <animateMotion dur="7s" begin="-3s"
+        repeatCount="indefinite"
+        path="M690 160 H1115"/>
+    </circle>
+  </g>
+
+  <!-- Pipeline nodes -->
+  <g stroke="url(#accent)" stroke-width="1.5" fill="#111f38">
+    <rect x="700" y="133" width="72" height="54" rx="10"/>
+    <rect x="824" y="133" width="72" height="54" rx="10"/>
+    <rect x="948" y="133" width="72" height="54" rx="10"/>
+
+    <path d="M772 160 H824 M896 160 H948"
+          stroke-width="2"/>
+
+    <path d="M815 155 L824 160 L815 165
+             M939 155 L948 160 L939 165"
+          fill="none"/>
+  </g>
+
+  <!-- Pipeline labels -->
+  <g fill="#cbd5e1"
+     font-family="Arial, Helvetica, sans-serif"
+     font-size="10" text-anchor="middle">
+    <text x="736" y="165">INGEST</text>
+    <text x="860" y="165">TRANSFORM</text>
+    <text x="984" y="165">ANALYZE</text>
+  </g>
+
+  <!-- Pulsing pipeline indicators -->
+  <g fill="#22d3ee">
+    <circle cx="736" cy="133" r="3">
+      <animate attributeName="opacity"
+        values=".25;1;.25" dur="2s"
+        repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="860" cy="133" r="3">
+      <animate attributeName="opacity"
+        values="1;.25;1" dur="2s"
+        repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="984" cy="133" r="3">
+      <animate attributeName="opacity"
+        values=".25;1;.25" dur="2s"
+        begin="-1s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Database illustration -->
+  <g transform="translate(1060 112)"
+     stroke="#a5b4fc" stroke-width="2"
+     fill="#172746">
+
+    <ellipse cx="42" cy="12" rx="30" ry="10"/>
+
+    <path d="M12 12 V75 C12 88 72 88 72 75 V12"/>
+
+    <path d="M12 33 C12 46 72 46 72 33
+             M12 54 C12 67 72 67 72 54"
+          fill="none"/>
+
+    <ellipse cx="42" cy="12" rx="30" ry="10"
+             fill="#1e3a5f"/>
+
+    <path d="M25 12 H59"
+          stroke="#22d3ee" stroke-linecap="round"/>
+  </g>
+
+  <!-- Database glow pulse -->
+  <circle cx="1102" cy="190" r="66"
+          fill="none" stroke="#22d3ee"
+          stroke-opacity=".22">
+    <animate attributeName="r"
+      values="58;72;58" dur="4s"
+      repeatCount="indefinite"/>
+
+    <animate attributeName="stroke-opacity"
+      values=".28;.05;.28" dur="4s"
+      repeatCount="indefinite"/>
   </circle>
 
-  <circle cx="820" cy="240" r="190" fill="url(#purpleGlow)">
-    <animate attributeName="cx" values="820;700;820"
-             dur="11s" repeatCount="indefinite"/>
-  </circle>
+  <!-- Main introduction -->
+  <g font-family="Arial, Helvetica, sans-serif">
 
-  <!-- Introduction -->
-  <text x="56" y="78"
-        font-family="Consolas, monospace"
-        font-size="15"
-        fill="#58a6ff">&lt;hello_world /&gt;</text>
-
-  <text x="56" y="140"
-        font-family="Arial, sans-serif"
-        font-size="30"
-        fill="#c9d1d9">Hi, I'm</text>
-
-  <text x="168" y="144"
-        font-family="Arial, sans-serif"
-        font-size="64"
-        font-weight="800"
-        fill="url(#gradient)">Kanika G</text>
-
-  <!-- Rotating messages -->
-  <g font-family="Consolas, monospace"
-     font-size="19"
-     fill="#7ee787">
-
-    <text x="56" y="188" opacity="0">
-      Data Engineering Enthusiast
-      <animate attributeName="opacity"
-               values="0;1;1;0;0"
-               keyTimes="0;.03;.29;.32;1"
-               dur="12s" repeatCount="indefinite"/>
+    <text x="66" y="105"
+          fill="#67e8f9"
+          font-size="15"
+          font-weight="700"
+          letter-spacing="4">
+      HELLO, I'M
     </text>
 
-    <text x="56" y="188" opacity="0">
-      PySpark · Airflow · BigQuery · dbt
-      <animate attributeName="opacity"
-               values="0;0;1;1;0;0"
-               keyTimes="0;.33;.36;.63;.66;1"
-               dur="12s" repeatCount="indefinite"/>
+    <text x="62" y="166"
+          fill="#f8fafc"
+          font-size="51"
+          font-weight="700"
+          letter-spacing="-1">
+      KANIKA G
     </text>
 
-    <text x="56" y="188" opacity="0">
-      Building Medallion Architecture Pipelines
-      <animate attributeName="opacity"
-               values="0;0;1;1;0"
-               keyTimes="0;.66;.69;.96;1"
-               dur="12s" repeatCount="indefinite"/>
+    <!-- Animated underline -->
+    <rect x="66" y="185" width="118" height="4"
+          rx="2" fill="url(#accent)">
+      <animate attributeName="width"
+        values="60;118;60"
+        dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="66" y="222"
+          fill="#cbd5e1"
+          font-size="20"
+          font-weight="600">
+      DATA ENGINEERING ENTHUSIAST
     </text>
 
+    <text x="66" y="253"
+          fill="#94a3b8"
+          font-size="14"
+          letter-spacing="1.1">
+      ETL  •  BIG DATA  •  ANALYTICS  •  FULL STACK
+    </text>
   </g>
 
-  <!-- Education and location -->
-  <text x="56" y="240"
-        font-family="Arial, sans-serif"
-        font-size="14"
-        fill="#8b949e">
-    MSc Software Systems · Coimbatore, India
-  </text>
+  <!-- Animated bottom accent -->
+  <path d="M66 282 H520"
+        stroke="#64748b" stroke-opacity=".25"/>
 
-  <!-- Animated accent -->
-  <rect x="56" y="256" width="120" height="3"
-        rx="1.5" fill="url(#gradient)">
-    <animate attributeName="width"
-             values="40;240;40"
-             dur="4s" repeatCount="indefinite"/>
-  </rect>
-
-  <!-- Bronze stage -->
-  <g>
-    <circle cx="690" cy="140" r="30"
-            fill="#cd7f32" fill-opacity=".12"
-            stroke="#cd7f32" stroke-width="2">
-      <animate attributeName="r"
-               values="30;34;30"
-               dur="3s" repeatCount="indefinite"/>
-    </circle>
-
-    <text x="690" y="149"
-          text-anchor="middle"
-          font-family="Arial, sans-serif"
-          font-size="26" font-weight="700"
-          fill="#cd7f32">B</text>
-
-    <text x="690" y="196"
-          text-anchor="middle"
-          font-family="Consolas, monospace"
-          font-size="12" letter-spacing="2"
-          fill="#8b949e">BRONZE</text>
-
-    <text x="690" y="213"
-          text-anchor="middle"
-          font-family="Consolas, monospace"
-          font-size="11" fill="#484f58">raw</text>
-  </g>
-
-  <!-- Silver stage -->
-  <g>
-    <circle cx="810" cy="140" r="30"
-            fill="#c0c0c0" fill-opacity=".12"
-            stroke="#c0c0c0" stroke-width="2">
-      <animate attributeName="r"
-               values="30;34;30"
-               dur="3s" begin=".6s"
-               repeatCount="indefinite"/>
-    </circle>
-
-    <text x="810" y="149"
-          text-anchor="middle"
-          font-family="Arial, sans-serif"
-          font-size="26" font-weight="700"
-          fill="#c0c0c0">S</text>
-
-    <text x="810" y="196"
-          text-anchor="middle"
-          font-family="Consolas, monospace"
-          font-size="12" letter-spacing="2"
-          fill="#8b949e">SILVER</text>
-
-    <text x="810" y="213"
-          text-anchor="middle"
-          font-family="Consolas, monospace"
-          font-size="11" fill="#484f58">clean</text>
-  </g>
-
-  <!-- Gold stage -->
-  <g>
-    <circle cx="930" cy="140" r="30"
-            fill="#ffd700" fill-opacity=".12"
-            stroke="#ffd700" stroke-width="2">
-      <animate attributeName="r"
-               values="30;34;30"
-               dur="3s" begin="1.2s"
-               repeatCount="indefinite"/>
-    </circle>
-
-    <text x="930" y="149"
-          text-anchor="middle"
-          font-family="Arial, sans-serif"
-          font-size="26" font-weight="700"
-          fill="#ffd700">G</text>
-
-    <text x="930" y="196"
-          text-anchor="middle"
-          font-family="Consolas, monospace"
-          font-size="12" letter-spacing="2"
-          fill="#8b949e">GOLD</text>
-
-    <text x="930" y="213"
-          text-anchor="middle"
-          font-family="Consolas, monospace"
-          font-size="11" fill="#484f58">insights</text>
-  </g>
-
-  <!-- Pipeline connections -->
-  <path d="M722 140H778 M842 140H898"
-        stroke="#30363d"
+  <path d="M66 282 H180"
+        stroke="url(#accent)"
         stroke-width="2"
-        stroke-dasharray="4 5"
-        fill="none"/>
-
-  <!-- Animated data packets: Bronze to Silver -->
-  <g fill="#58a6ff">
-    <circle r="4">
-      <animateMotion dur="2.4s" repeatCount="indefinite"
-                     path="M722 140H778"/>
-      <animate attributeName="opacity"
-               values="0;1;1;0"
-               dur="2.4s" repeatCount="indefinite"/>
-    </circle>
-    <circle r="4">
-      <animateMotion dur="2.4s" begin=".8s"
-                     repeatCount="indefinite"
-                     path="M722 140H778"/>
-      <animate attributeName="opacity"
-               values="0;1;1;0"
-               dur="2.4s" begin=".8s"
-               repeatCount="indefinite"/>
-    </circle>
-    <circle r="4">
-      <animateMotion dur="2.4s" begin="1.6s"
-                     repeatCount="indefinite"
-                     path="M722 140H778"/>
-      <animate attributeName="opacity"
-               values="0;1;1;0"
-               dur="2.4s" begin="1.6s"
-               repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-  <!-- Animated data packets: Silver to Gold -->
-  <g fill="#bc8cff">
-    <circle r="4">
-      <animateMotion dur="2.4s" begin=".4s"
-                     repeatCount="indefinite"
-                     path="M842 140H898"/>
-      <animate attributeName="opacity"
-               values="0;1;1;0"
-               dur="2.4s" begin=".4s"
-               repeatCount="indefinite"/>
-    </circle>
-    <circle r="4">
-      <animateMotion dur="2.4s" begin="1.2s"
-                     repeatCount="indefinite"
-                     path="M842 140H898"/>
-      <animate attributeName="opacity"
-               values="0;1;1;0"
-               dur="2.4s" begin="1.2s"
-               repeatCount="indefinite"/>
-    </circle>
-    <circle r="4">
-      <animateMotion dur="2.4s" begin="2s"
-                     repeatCount="indefinite"
-                     path="M842 140H898"/>
-      <animate attributeName="opacity"
-               values="0;1;1;0"
-               dur="2.4s" begin="2s"
-               repeatCount="indefinite"/>
-    </circle>
-  </g>
+        stroke-linecap="round">
+    <animate attributeName="x2"
+      values="110;520;110"
+      dur="6s" repeatCount="indefinite"/>
+  </path>
 
 </svg>
