@@ -1,37 +1,322 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="100%" role="img" aria-label="Technical skills">
-<g opacity="0"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.000;0.200" dur="2s" fill="freeze"/><rect x="0.5" y="0.5" width="315" height="209" rx="16" fill="#0d1117" stroke="#58a6ff" stroke-opacity=".35"><animate attributeName="stroke-opacity" values=".25;.7;.25" dur="4s" begin="0.0s" repeatCount="indefinite"/></rect><circle cx="30" cy="32" r="6" fill="#58a6ff"><animate attributeName="opacity" values="1;.3;1" dur="2.5s" begin="0.0s" repeatCount="indefinite"/></circle><text x="46" y="37" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">Languages</text><rect x="16" y="56" width="66" height="26" rx="13" fill="#58a6ff" fill-opacity=".13" stroke="#58a6ff" stroke-opacity=".45"/><text x="49.0" y="73.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Python</text>
-<rect x="90" y="56" width="52" height="26" rx="13" fill="#58a6ff" fill-opacity=".13" stroke="#58a6ff" stroke-opacity=".45"/><text x="116.0" y="73.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">HTML</text>
-<rect x="150" y="56" width="44" height="26" rx="13" fill="#58a6ff" fill-opacity=".13" stroke="#58a6ff" stroke-opacity=".45"/><text x="172.0" y="73.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">CSS</text>
-<rect x="202" y="56" width="96" height="26" rx="13" fill="#58a6ff" fill-opacity=".13" stroke="#58a6ff" stroke-opacity=".45"/><text x="250.0" y="73.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">JavaScript</text></g>
-<g opacity="0"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.060;0.260" dur="2s" fill="freeze"/><rect x="342.5" y="0.5" width="315" height="209" rx="16" fill="#0d1117" stroke="#7ee787" stroke-opacity=".35"><animate attributeName="stroke-opacity" values=".25;.7;.25" dur="4s" begin="0.5s" repeatCount="indefinite"/></rect><circle cx="372" cy="32" r="6" fill="#7ee787"><animate attributeName="opacity" values="1;.3;1" dur="2.5s" begin="0.3s" repeatCount="indefinite"/></circle><text x="388" y="37" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">Data Engineering</text><rect x="358" y="56" width="74" height="26" rx="13" fill="#7ee787" fill-opacity=".13" stroke="#7ee787" stroke-opacity=".45"/><text x="395.0" y="73.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">PySpark</text>
-<rect x="440" y="56" width="111" height="26" rx="13" fill="#7ee787" fill-opacity=".13" stroke="#7ee787" stroke-opacity=".45"/><text x="495.5" y="73.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Apache Spark</text>
-<rect x="559" y="56" width="74" height="26" rx="13" fill="#7ee787" fill-opacity=".13" stroke="#7ee787" stroke-opacity=".45"/><text x="596.0" y="73.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Airflow</text>
-<rect x="358" y="90" width="52" height="26" rx="13" fill="#7ee787" fill-opacity=".13" stroke="#7ee787" stroke-opacity=".45"/><text x="384.0" y="107.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">DAGs</text>
-<rect x="418" y="90" width="44" height="26" rx="13" fill="#7ee787" fill-opacity=".13" stroke="#7ee787" stroke-opacity=".45"/><text x="440.0" y="107.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">dbt</text>
-<rect x="470" y="90" width="74" height="26" rx="13" fill="#7ee787" fill-opacity=".13" stroke="#7ee787" stroke-opacity=".45"/><text x="507.0" y="107.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">ETL/ELT</text>
-<rect x="358" y="124" width="185" height="26" rx="13" fill="#7ee787" fill-opacity=".13" stroke="#7ee787" stroke-opacity=".45"/><text x="450.5" y="141.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Medallion Architecture</text>
-<rect x="358" y="158" width="140" height="26" rx="13" fill="#7ee787" fill-opacity=".13" stroke="#7ee787" stroke-opacity=".45"/><text x="428.0" y="175.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Data Warehousing</text></g>
-<g opacity="0"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.120;0.320" dur="2s" fill="freeze"/><rect x="684.5" y="0.5" width="315" height="209" rx="16" fill="#0d1117" stroke="#f2cc60" stroke-opacity=".35"><animate attributeName="stroke-opacity" values=".25;.7;.25" dur="4s" begin="1.0s" repeatCount="indefinite"/></rect><circle cx="714" cy="32" r="6" fill="#f2cc60"><animate attributeName="opacity" values="1;.3;1" dur="2.5s" begin="0.6s" repeatCount="indefinite"/></circle><text x="730" y="37" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">Databases &amp; Warehouses</text><rect x="700" y="56" width="74" height="26" rx="13" fill="#f2cc60" fill-opacity=".13" stroke="#f2cc60" stroke-opacity=".45"/><text x="737.0" y="73.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">MongoDB</text>
-<rect x="782" y="56" width="44" height="26" rx="13" fill="#f2cc60" fill-opacity=".13" stroke="#f2cc60" stroke-opacity=".45"/><text x="804.0" y="73.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">SQL</text>
-<rect x="834" y="56" width="81" height="26" rx="13" fill="#f2cc60" fill-opacity=".13" stroke="#f2cc60" stroke-opacity=".45"/><text x="874.5" y="73.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">BigQuery</text>
-<rect x="923" y="56" width="59" height="26" rx="13" fill="#f2cc60" fill-opacity=".13" stroke="#f2cc60" stroke-opacity=".45"/><text x="952.5" y="73.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">MySQL</text>
-<rect x="700" y="90" width="66" height="26" rx="13" fill="#f2cc60" fill-opacity=".13" stroke="#f2cc60" stroke-opacity=".45"/><text x="733.0" y="107.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">DuckDB</text></g>
-<g opacity="0"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.180;0.380" dur="2s" fill="freeze"/><rect x="0.5" y="230.5" width="315" height="209" rx="16" fill="#0d1117" stroke="#bc8cff" stroke-opacity=".35"><animate attributeName="stroke-opacity" values=".25;.7;.25" dur="4s" begin="1.5s" repeatCount="indefinite"/></rect><circle cx="30" cy="262" r="6" fill="#bc8cff"><animate attributeName="opacity" values="1;.3;1" dur="2.5s" begin="0.8999999999999999s" repeatCount="indefinite"/></circle><text x="46" y="267" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">Cloud &amp; DevOps</text><rect x="16" y="286" width="44" height="26" rx="13" fill="#bc8cff" fill-opacity=".13" stroke="#bc8cff" stroke-opacity=".45"/><text x="38.0" y="303.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">AWS</text>
-<rect x="68" y="286" width="44" height="26" rx="13" fill="#bc8cff" fill-opacity=".13" stroke="#bc8cff" stroke-opacity=".45"/><text x="90.0" y="303.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">GCP</text>
-<rect x="120" y="286" width="96" height="26" rx="13" fill="#bc8cff" fill-opacity=".13" stroke="#bc8cff" stroke-opacity=".45"/><text x="168.0" y="303.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Kubernetes</text>
-<rect x="224" y="286" width="66" height="26" rx="13" fill="#bc8cff" fill-opacity=".13" stroke="#bc8cff" stroke-opacity=".45"/><text x="257.0" y="303.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Docker</text>
-<rect x="16" y="320" width="59" height="26" rx="13" fill="#bc8cff" fill-opacity=".13" stroke="#bc8cff" stroke-opacity=".45"/><text x="45.5" y="337.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Linux</text></g>
-<g opacity="0"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.240;0.440" dur="2s" fill="freeze"/><rect x="342.5" y="230.5" width="315" height="209" rx="16" fill="#0d1117" stroke="#f778ba" stroke-opacity=".35"><animate attributeName="stroke-opacity" values=".25;.7;.25" dur="4s" begin="2.0s" repeatCount="indefinite"/></rect><circle cx="372" cy="262" r="6" fill="#f778ba"><animate attributeName="opacity" values="1;.3;1" dur="2.5s" begin="1.2s" repeatCount="indefinite"/></circle><text x="388" y="267" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">BI &amp; Visualization</text><rect x="358" y="286" width="81" height="26" rx="13" fill="#f778ba" fill-opacity=".13" stroke="#f778ba" stroke-opacity=".45"/><text x="398.5" y="303.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Power BI</text>
-<rect x="447" y="286" width="74" height="26" rx="13" fill="#f778ba" fill-opacity=".13" stroke="#f778ba" stroke-opacity=".45"/><text x="484.0" y="303.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Tableau</text>
-<rect x="529" y="286" width="66" height="26" rx="13" fill="#f778ba" fill-opacity=".13" stroke="#f778ba" stroke-opacity=".45"/><text x="562.0" y="303.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Looker</text>
-<rect x="358" y="320" width="89" height="26" rx="13" fill="#f778ba" fill-opacity=".13" stroke="#f778ba" stroke-opacity=".45"/><text x="402.5" y="337.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Streamlit</text>
-<rect x="455" y="320" width="81" height="26" rx="13" fill="#f778ba" fill-opacity=".13" stroke="#f778ba" stroke-opacity=".45"/><text x="495.5" y="337.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Chart.js</text></g>
-<g opacity="0"><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.300;0.500" dur="2s" fill="freeze"/><rect x="684.5" y="230.5" width="315" height="209" rx="16" fill="#0d1117" stroke="#ffa657" stroke-opacity=".35"><animate attributeName="stroke-opacity" values=".25;.7;.25" dur="4s" begin="2.5s" repeatCount="indefinite"/></rect><circle cx="714" cy="262" r="6" fill="#ffa657"><animate attributeName="opacity" values="1;.3;1" dur="2.5s" begin="1.5s" repeatCount="indefinite"/></circle><text x="730" y="267" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">Frameworks &amp; Tools</text><rect x="700" y="286" width="66" height="26" rx="13" fill="#ffa657" fill-opacity=".13" stroke="#ffa657" stroke-opacity=".45"/><text x="733.0" y="303.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Pandas</text>
-<rect x="774" y="286" width="74" height="26" rx="13" fill="#ffa657" fill-opacity=".13" stroke="#ffa657" stroke-opacity=".45"/><text x="811.0" y="303.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">FastAPI</text>
-<rect x="856" y="286" width="89" height="26" rx="13" fill="#ffa657" fill-opacity=".13" stroke="#ffa657" stroke-opacity=".45"/><text x="900.5" y="303.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Bootstrap</text>
-<rect x="700" y="320" width="74" height="26" rx="13" fill="#ffa657" fill-opacity=".13" stroke="#ffa657" stroke-opacity=".45"/><text x="737.0" y="337.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Laravel</text>
-<rect x="782" y="320" width="66" height="26" rx="13" fill="#ffa657" fill-opacity=".13" stroke="#ffa657" stroke-opacity=".45"/><text x="815.0" y="337.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Cursor</text>
-<rect x="856" y="320" width="81" height="26" rx="13" fill="#ffa657" fill-opacity=".13" stroke="#ffa657" stroke-opacity=".45"/><text x="896.5" y="337.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Windsurf</text>
-<rect x="700" y="354" width="81" height="26" rx="13" fill="#ffa657" fill-opacity=".13" stroke="#ffa657" stroke-opacity=".45"/><text x="740.5" y="371.5" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#e6edf3">Zencoder</text></g>
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1000" height="600"
+     viewBox="0 0 1000 600">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080f1c"/>
+      <stop offset="100%" stop-color="#101b31"/>
+    </linearGradient>
+
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity=".28"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="card1"><rect x="25" y="95" width="300" height="220" rx="18"/></clipPath>
+    <clipPath id="card2"><rect x="350" y="95" width="300" height="220" rx="18"/></clipPath>
+    <clipPath id="card3"><rect x="675" y="95" width="300" height="220" rx="18"/></clipPath>
+    <clipPath id="card4"><rect x="25" y="340" width="300" height="220" rx="18"/></clipPath>
+    <clipPath id="card5"><rect x="350" y="340" width="300" height="220" rx="18"/></clipPath>
+    <clipPath id="card6"><rect x="675" y="340" width="300" height="220" rx="18"/></clipPath>
+
+    <style>
+      .heading {
+        font-family: Arial, sans-serif;
+        font-size: 27px;
+        font-weight: bold;
+        fill: #e6edf3;
+      }
+      .category {
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        font-weight: bold;
+        fill: #e6edf3;
+      }
+      .skill {
+        font-family: Arial, sans-serif;
+        font-size: 12px;
+        fill: #c9d5e5;
+      }
+      .card {
+        fill: #101b2c;
+        stroke: #263b58;
+        stroke-width: 1.4;
+      }
+      .icon {
+        width: 25px;
+        height: 25px;
+      }
+      .card-outline {
+        fill: none;
+        stroke: url(#neon);
+        stroke-width: 1.5;
+        opacity: .45;
+      }
+      .scan {
+        fill: url(#scan);
+        opacity: .8;
+      }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="600" rx="20" fill="url(#bg)"/>
+
+  <!-- Background particles -->
+  <g fill="#22d3ee">
+    <circle cx="120" cy="45" r="2">
+      <animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="850" cy="55" r="2">
+      <animate attributeName="opacity" values="1;.2;1" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="500" cy="570" r="2">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="940" cy="300" r="2">
+      <animate attributeName="opacity" values=".3;1;.3" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Main heading -->
+  <text x="500" y="48" text-anchor="middle" class="heading">
+    TECH STACK &amp; EXPERTISE
+  </text>
+  <rect x="390" y="62" width="220" height="3" rx="2" fill="url(#neon)">
+    <animate attributeName="width" values="100;220;100" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="x" values="450;390;450" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- CARD 1: Languages -->
+  <g>
+    <rect class="card" x="25" y="95" width="300" height="220" rx="18"/>
+    <rect class="card-outline" x="25" y="95" width="300" height="220" rx="18">
+      <animate attributeName="opacity" values=".3;.9;.3" dur="3s" repeatCount="indefinite"/>
+    </rect>
+    <text x="48" y="128" class="category">01 / Languages</text>
+
+    <g transform="translate(50 150)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Python</text>
+    </g>
+    <g transform="translate(190 150)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Java</text>
+    </g>
+    <g transform="translate(50 205)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">HTML</text>
+    </g>
+    <g transform="translate(190 205)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">CSS</text>
+    </g>
+    <g transform="translate(50 260)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">JavaScript</text>
+    </g>
+
+    <rect class="scan" x="25" y="95" width="80" height="220" clip-path="url(#card1)">
+      <animate attributeName="x" values="-80;330" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- CARD 2: Data Engineering -->
+  <g>
+    <rect class="card" x="350" y="95" width="300" height="220" rx="18"/>
+    <rect class="card-outline" x="350" y="95" width="300" height="220" rx="18">
+      <animate attributeName="opacity" values=".3;.9;.3" dur="3s" begin=".5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="373" y="128" class="category">02 / Data Engineering</text>
+
+    <g transform="translate(375 150)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachespark/apachespark-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">PySpark</text>
+    </g>
+    <g transform="translate(515 150)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Airflow</text>
+    </g>
+    <g transform="translate(375 205)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">ETL / ELT</text>
+    </g>
+    <g transform="translate(515 205)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">DAGs</text>
+    </g>
+    <g transform="translate(375 260)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Medallion</text>
+    </g>
+    <g transform="translate(515 260)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dbt/dbt-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">dbt</text>
+    </g>
+
+    <rect class="scan" x="350" y="95" width="80" height="220" clip-path="url(#card2)">
+      <animate attributeName="x" values="270;655" dur="5s" begin=".5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- CARD 3: Databases -->
+  <g>
+    <rect class="card" x="675" y="95" width="300" height="220" rx="18"/>
+    <rect class="card-outline" x="675" y="95" width="300" height="220" rx="18">
+      <animate attributeName="opacity" values=".3;.9;.3" dur="3s" begin="1s" repeatCount="indefinite"/>
+    </rect>
+    <text x="698" y="128" class="category">03 / Databases &amp; Warehouses</text>
+
+    <g transform="translate(700 150)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">MongoDB</text>
+    </g>
+    <g transform="translate(840 150)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">MySQL</text>
+    </g>
+    <g transform="translate(700 205)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">SQL</text>
+    </g>
+    <g transform="translate(840 205)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">BigQuery</text>
+    </g>
+    <g transform="translate(700 260)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/duckdb/duckdb-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">DuckDB</text>
+    </g>
+
+    <rect class="scan" x="675" y="95" width="80" height="220" clip-path="url(#card3)">
+      <animate attributeName="x" values="595;980" dur="5s" begin="1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- CARD 4: Cloud & DevOps -->
+  <g>
+    <rect class="card" x="25" y="340" width="300" height="220" rx="18"/>
+    <rect class="card-outline" x="25" y="340" width="300" height="220" rx="18">
+      <animate attributeName="opacity" values=".3;.9;.3" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="48" y="373" class="category">04 / Cloud &amp; DevOps</text>
+
+    <g transform="translate(50 395)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">AWS</text>
+    </g>
+    <g transform="translate(190 395)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">GCP</text>
+    </g>
+    <g transform="translate(50 450)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Docker</text>
+    </g>
+    <g transform="translate(190 450)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Kubernetes</text>
+    </g>
+    <g transform="translate(50 505)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Linux</text>
+    </g>
+
+    <rect class="scan" x="25" y="340" width="80" height="220" clip-path="url(#card4)">
+      <animate attributeName="x" values="-80;330" dur="5s" begin="1.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- CARD 5: BI & Visualization -->
+  <g>
+    <rect class="card" x="350" y="340" width="300" height="220" rx="18"/>
+    <rect class="card-outline" x="350" y="340" width="300" height="220" rx="18">
+      <animate attributeName="opacity" values=".3;.9;.3" dur="3s" begin="2s" repeatCount="indefinite"/>
+    </rect>
+    <text x="373" y="373" class="category">05 / BI &amp; Visualization</text>
+
+    <g transform="translate(375 395)">
+      <image xlink:href="https://cdn.simpleicons.org/powerbi/F2C811" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Power BI</text>
+    </g>
+    <g transform="translate(515 395)">
+      <image xlink:href="https://cdn.simpleicons.org/tableau/E97627" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Tableau</text>
+    </g>
+    <g transform="translate(375 450)">
+      <image xlink:href="https://cdn.simpleicons.org/looker/4285F4" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Looker</text>
+    </g>
+    <g transform="translate(515 450)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Streamlit</text>
+    </g>
+    <g transform="translate(375 505)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Chart.js</text>
+    </g>
+
+    <rect class="scan" x="350" y="340" width="80" height="220" clip-path="url(#card5)">
+      <animate attributeName="x" values="270;655" dur="5s" begin="2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- CARD 6: Frameworks & Tools -->
+  <g>
+    <rect class="card" x="675" y="340" width="300" height="220" rx="18"/>
+    <rect class="card-outline" x="675" y="340" width="300" height="220" rx="18">
+      <animate attributeName="opacity" values=".3;.9;.3" dur="3s" begin="2.5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="698" y="373" class="category">06 / Frameworks &amp; Tools</text>
+
+    <g transform="translate(700 395)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Pandas</text>
+    </g>
+    <g transform="translate(840 395)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">FastAPI</text>
+    </g>
+    <g transform="translate(700 450)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Bootstrap</text>
+    </g>
+    <g transform="translate(840 450)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Laravel</text>
+    </g>
+    <g transform="translate(700 505)">
+      <image xlink:href="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="27" height="27"/>
+      <text x="40" y="19" class="skill">Git</text>
+    </g>
+
+    <rect class="scan" x="675" y="340" width="80" height="220" clip-path="url(#card6)">
+      <animate attributeName="x" values="595;980" dur="5s" begin="2.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Footer -->
+  <text x="500" y="585" text-anchor="middle"
+        font-family="Arial, sans-serif" font-size="11"
+        fill="#7186a5">
+    BUILDING • PROCESSING • TRANSFORMING • VISUALIZING
+  </text>
 </svg>
