@@ -21,8 +21,9 @@
     </filter>
   </defs>
 
-  <!-- Connected Server Icon -->
-  <g fill="none"
+  <!-- Server Icon -->
+  <g transform="translate(-15,0)"
+     fill="none"
      stroke="url(#silverGradient)"
      stroke-width="2.5"
      stroke-linecap="round"
@@ -31,14 +32,14 @@
 
     <rect x="88" y="10" width="38" height="17" rx="3"/>
     <rect x="88" y="34" width="38" height="17" rx="3"/>
-
     <path d="M95 18 H96 M102 18 H119"/>
     <path d="M95 42 H96 M102 42 H119"/>
     <path d="M107 27 V34"/>
   </g>
 
-  <!-- Heading -->
-  <text x="145" y="38"
+  <!-- Centered Heading -->
+  <text x="315" y="38"
+        text-anchor="middle"
         font-family="Arial, sans-serif"
         font-size="25"
         font-weight="bold"
