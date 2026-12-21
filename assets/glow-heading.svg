@@ -4,8 +4,19 @@
      viewBox="0 0 600 55">
 
   <defs>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
+    <linearGradient id="silverGradient"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="50%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+
+    <filter id="silverGlow"
+            x="-30%" y="-50%"
+            width="160%" height="200%">
+      <feGaussianBlur stdDeviation="2.5"
+                      result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
@@ -18,12 +29,14 @@
         font-family="Arial, sans-serif"
         font-size="25"
         font-weight="bold"
-        fill="#00D9FF"
-        filter="url(#glow)">
+        fill="url(#silverGradient)"
+        filter="url(#silverGlow)">
+
     💻 Programming Languages
+
     <animate attributeName="opacity"
-             values="0.75;1;0.75"
-             dur="3s"
+             values="0.8;1;0.8"
+             dur="4s"
              repeatCount="indefinite"/>
   </text>
 </svg>
