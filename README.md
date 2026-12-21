@@ -32,12 +32,17 @@
 
 ---
 
+
 ## 🛠️ Tech Stack
 
-### Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,js,html,css" />
+<p align="center">
+  <img
+    src="assets/skills-bento.svg"
+    alt="Animated Technology Stack - Programming, Data Engineering, Cloud, Databases and Analytics"
+    width="100%"
+  />
 </p>
+
 
 ### Data Engineering & Processing
 <p>
