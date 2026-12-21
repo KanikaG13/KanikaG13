@@ -30,7 +30,7 @@
         font-weight="bold"
         fill="url(#silverGradient)"
         filter="url(#silverGlow)">
-    Programming Languages
+    💻 Programming Languages
 
     <animate attributeName="opacity"
              values="0.85;1;0.85"
