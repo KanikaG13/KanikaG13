@@ -1,0 +1,56 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="600" height="60"
+     viewBox="0 0 600 60">
+
+  <defs>
+    <linearGradient id="silverGradient"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F1F5F9"/>
+      <stop offset="50%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+
+    <filter id="silverGlow">
+      <feGaussianBlur stdDeviation="1.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Analytics Icon -->
+  <g fill="none"
+     stroke="url(#silverGradient)"
+     stroke-width="2.5"
+     stroke-linecap="round"
+     stroke-linejoin="round"
+     filter="url(#silverGlow)">
+
+    <path d="M88 46 V14"/>
+    <path d="M88 46 H132"/>
+
+    <rect x="96" y="32" width="7" height="14" rx="1"/>
+    <rect x="108" y="24" width="7" height="22" rx="1"/>
+    <rect x="120" y="15" width="7" height="31" rx="1"/>
+
+    <path d="M95 27 L108 18 L117 21 L130 9"/>
+  </g>
+
+  <!-- Heading -->
+  <text x="145" y="38"
+        font-family="Arial, sans-serif"
+        font-size="23"
+        font-weight="bold"
+        fill="url(#silverGradient)"
+        filter="url(#silverGlow)">
+    Data Analytics &amp; Visualization
+
+    <animate attributeName="opacity"
+             values="0.85;1;0.85"
+             dur="4s"
+             repeatCount="indefinite"/>
+  </text>
+</svg>
